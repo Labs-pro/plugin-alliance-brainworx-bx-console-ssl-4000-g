@@ -62,3 +62,4 @@ Set the mix knob to 100 percent and TMT on from day one, then mix with the EQ on
 Plugin Alliance, Brainworx, and SSL are trademarks of their respective owners. bx Console SSL 4000 G is an emulation and is not affiliated with or endorsed by Solid State Logic. Feature details may differ between plugin versions.
 
 <!-- m:18c6eb6c05 -->
+
